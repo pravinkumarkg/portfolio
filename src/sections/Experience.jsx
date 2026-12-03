@@ -8,7 +8,7 @@ const Experience = ({ refProp }) => {
                 <div className="experience-section px-4 xxl:px-0 py-10 xl:py-20 max-w-[1440px] m-auto text-center" id="experience-section">
                     <h2 className="text-[26px] md:text-[32px] lg:text-[40px] font-medium mb-3 text-gray-900 dark:text-gray-100">Experience</h2>
                     <p className="text-gray-600 dark:text-gray-300 max-w-2xl m-auto mb-5 lg:mb-12">6+ years of professional growth and impactful contributions</p>
-                    <div className="exp-section-wrapper max-w-3xl m-auto">
+                    <div className="exp-section-wrapper max-w-4xl m-auto">
                         <div className="exp-section mb-5 bg-white dark:bg-transparent border border-[#bdbdbd] p-4 md:p-6 rounded-lg hover:shadow-[7px_7px_10px_-6px_#bdbdbd,3px_3px_0px_-4px_#bdbdbd] transition-all duration-300 ease-in-out">
                             <div className="flex gap-3">
                                 <div className="bg-stone-300 rounded-full p-2 w-10 h-10 flex items-center justify-center">
@@ -16,23 +16,22 @@ const Experience = ({ refProp }) => {
                                 </div>
                                 <div className="flex gap-2 flex-col sm:flex-row justify-between w-full mb-4">
                                     <div className="text-left">
-                                        <p className="text-[18px] font-medium text-gray-600 dark:text-gray-300">Sr. Software Developer</p>
-                                        <p className="text-[#717182] dark:text-gray-100">Elito Innovations Pvt Ltd</p>
+                                        <p className="text-[18px] font-medium text-gray-600 dark:text-gray-300">Senior Software Developer</p>
+                                        <p className="text-[#717182] dark:text-gray-100">Elito Innovations Private Limited – A Swipewire Technologies Group Company</p>
                                     </div>
                                     <div className="flex gap-2 text-[#717182] dark:text-gray-100">
-                                        <AiOutlineCalendar className="text-[22px]" />Feb 2023 - Present
+                                        <AiOutlineCalendar className="text-[22px]" />March 2024 - Present
                                     </div>
                                 </div>
                             </div>
 
                             <div className="text-left ml-7 md:ml-17 text-[#717182] dark:text-gray-300">
                                 <ul className="list-disc flex gap-3 flex-col">
-                                    <li>Developed and maintained responsive user interfaces for admin panels, dashboards, payment modules and client-facing applications.</li>
-                                    <li>Built interactive UI features using JavaScript (ES6+), jQuery and animation libraries to improve usability and user experience.</li>
-                                    <li>Optimized frontend performance by improving CSS/JavaScript assets and implementing lazy loading where appropriate.</li>
-                                    <li>Resolved UI defects, cross-browser compatibility issues and mobile responsiveness problems across development sprints.</li>
-                                    <li>Refactored legacy CSS and frontend code to improve maintainability, reduce duplication and support ongoing feature development.</li>
-                                    <li>Collaborated within Agile development workflows to deliver UI enhancements, bug fixes and application improvements.</li>
+                                    <li>Developed and maintained affiliate admin panels and user-facing portals with multi-theme support and customizable UI layouts.</li>
+                                    <li>Contributed to the ZRAI fintech platform, developing Merchant and Partner portals for onboarding, verification, and account management.</li>
+                                    <li>Built responsive dashboards and reusable UI components to deliver consistent user experiences across applications.</li>
+                                    <li>Enhanced frontend performance and maintainability through CSS optimization, code refactoring, and reusable development patterns.</li>
+                                    <li>Collaborated with backend and QA teams on API integration, troubleshooting, feature enhancements, and defect resolution within Agile workflows.</li>
                                 </ul>
                             </div>
                         </div>
@@ -43,11 +42,36 @@ const Experience = ({ refProp }) => {
                                 </div>
                                 <div className="flex gap-2 flex-col sm:flex-row justify-between w-full mb-4">
                                     <div className="text-left">
-                                        <p className="text-[18px] font-medium text-gray-600 dark:text-gray-300">Junior Software Engineer</p>
+                                        <p className="text-[18px] font-medium text-gray-600 dark:text-gray-300">Software Developer</p>
+                                        <p className="text-[#717182] dark:text-gray-100">Swipewire Technologies</p>
+                                    </div>
+                                    <div className="flex gap-2 text-[#717182] dark:text-gray-100">
+                                        <AiOutlineCalendar className="text-[22px]" />February 2023 - March 2024
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div className="text-left ml-7 md:ml-17 text-[#717182] dark:text-gray-300">
+                                <ul className="list-disc flex gap-3 flex-col">
+                                    <li>Developed responsive payment module interfaces with frontend form validation and interactive features.</li>
+                                    <li>Built dynamic UI components using JavaScript (ES6+), React.js, jQuery, and GSAP.</li>
+                                    <li>Resolved UI defects and ensured cross-browser compatibility and mobile responsiveness.</li>
+                                    <li>Collaborated with backend and QA teams on functional testing, bug fixes, and UI enhancements within Agile workflows.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div className="exp-section mb-5 bg-white dark:bg-transparent border border-[#bdbdbd] p-4 md:p-6 rounded-lg hover:shadow-[7px_7px_10px_-6px_#bdbdbd,3px_3px_0px_-4px_#bdbdbd] transition-all duration-300 ease-in-out">
+                            <div className="flex gap-3">
+                                <div className="bg-stone-300 rounded-full p-2 w-10 h-10 flex items-center justify-center">
+                                    <FiBriefcase className="text-[24px]" />
+                                </div>
+                                <div className="flex gap-2 flex-col sm:flex-row justify-between w-full mb-4">
+                                    <div className="text-left">
+                                        <p className="text-[18px] font-medium text-gray-600 dark:text-gray-300">Web Developer</p>
                                         <p className="text-[#717182] dark:text-gray-100">Madon Limited</p>
                                     </div>
                                     <div className="flex gap-2 text-[#717182] dark:text-gray-100">
-                                        <AiOutlineCalendar className="text-[22px]" />June 2020 - Feb 2023
+                                        <AiOutlineCalendar className="text-[22px]" />May 2020 - February 2023
                                     </div>
                                 </div>
                             </div>
@@ -79,10 +103,10 @@ const Experience = ({ refProp }) => {
                                 <div className="flex gap-2 flex-col sm:flex-row justify-between w-full mb-4">
                                     <div className="text-left">
                                         <p className="text-[18px] font-medium text-gray-600 dark:text-gray-300">Intern</p>
-                                        <p className="text-[#717182] dark:text-gray-300">Madon Limited</p>
+                                        <p className="text-[#717182] dark:text-gray-300">SPLIT Chennai Private Limited</p>
                                     </div>
                                     <div className="flex gap-2 text-[#717182] dark:text-gray-300">
-                                        <AiOutlineCalendar className="text-[22px]" />Sep 2019 - May 2020
+                                        <AiOutlineCalendar className="text-[22px]" />October 2019 - May 2020
                                     </div>
                                 </div>
                             </div>
